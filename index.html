@@ -1,56 +1,87 @@
 <!DOCTYPE html>
-<html>
+<html lang="it">
 <head>
   <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Piero Tenace</title>
-<meta name="description" content="My personal web site">
-
-<link rel="stylesheet" href="/css/main.css">
-<link rel="canonical" href="http://pierotenace.com/">
-<link rel="alternate" type="application/rss+xml" title="Piero Tenace" href="http://pierotenace.com/feed.xml" />
-
-<!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-115949096-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-115949096-1');
-</script>
-
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Piero Tenace – IT e trasporto pubblico</title>
+  <meta name="description" content="Piero Tenace, Perugia. Coordino l'IT dell'Umbria in Busitalia (Gruppo FS) e porto strumenti digitali nel trasporto pubblico.">
+  <meta property="og:title" content="Piero Tenace">
+  <meta property="og:description" content="Se l'autobus parte, il mio computer ha fatto il suo dovere.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="http://pierotenace.com/images/author.png">
+  <link rel="canonical" href="http://pierotenace.com/">
+  <link rel="stylesheet" href="/css/main.css">
+  <style>
+    body { color: #3f4650; background: #fff; border-top: 6px solid #337ab7; }
+    .pagina { max-width: 760px; margin: 0 auto; padding: 64px 24px 48px; }
+    .pagina p { font-weight: 400; line-height: 1.65; margin: 0 0 1em; }
+    .pagina a { color: #2a669b; text-decoration: underline; text-underline-offset: 3px; }
+    .pagina a:hover { color: #1c4568; }
+    .pagina a:focus-visible { outline: 3px solid #337ab7; outline-offset: 4px; }
+    .intro { display: grid; grid-template-columns: 168px 1fr; gap: 40px; align-items: start; }
+    .intro img { width: 168px; height: 168px; object-fit: cover; object-position: center 15%; border-radius: 50%; }
+    .intro .nome { color: #2a669b; font-weight: 700; margin: 0 0 .5em; }
+    .intro h1 { color: #1f2730; font-size: 2.1rem; line-height: 1.2; margin: 0 0 .7em; text-wrap: balance; }
+    .pagina h2 { color: #1f2730; font-size: 1.35rem; margin: 56px 0 20px; }
+    .eventi { list-style: none; margin: 0; padding: 0; }
+    .eventi li { display: grid; grid-template-columns: 168px 1fr; gap: 8px 40px; padding: 16px 0; border-top: 1px solid #dfe4ea; }
+    .eventi strong { color: #1f2730; display: block; }
+    .eventi .luogo { color: #5b6570; }
+    .eventi .emoji { margin-right: 8px; }
+    .contatti { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 12px 28px; }
+    .contatti a { display: inline-block; padding: 6px 0; }
+    .contatti .icon { margin-right: 8px; vertical-align: -1px; }
+    footer { margin-top: 56px; color: #5b6570; font-size: .875rem; }
+    @media (max-width: 620px) {
+      .pagina { padding-top: 40px; }
+      .intro { grid-template-columns: 1fr; gap: 24px; }
+      .intro img { width: 128px; height: 128px; }
+      .intro h1 { font-size: 1.7rem; }
+      .eventi li { grid-template-columns: 1fr; }
+    }
+  </style>
 </head>
 <body>
-  <section class="hero">
-  <div class="hero-inner">
-    <div class="container">
-      <img src="/images/author.png" alt="author thumb" class="dot">
-      
-      <h3>Hello I'm <strong itemprop="name">Piero Tenace</strong>, a <em itemprop="jobTitle">System and Software Engineer</em>.</h3>
-      <h3>I'm from the wonderful Perugia, Italy and I do stuff with computers. <br> After completing my Bachelor of Science degree in Computer Science at <a href="http://www.dmi.unipg.it/"> University of Perugia</a>, I jumped into the IT industry without the slightest hesitation.
-	  <br><br> Two years at <a href="https://www.ptvgroup.com"> Ptvgroup </a> as a software engineer helped me kick off my career and taught me how to work as a team player to deliver windows mobile application.
-	  Now I'm working as a System Engineer for <a href="http://www.fsbusitalia.it/" >FS Busitalia </a> and I'm fully committed to implement and maintain the organization's technology infrastructure.
-	  <br><br>I'm well organized and I always look for challenges and opportunities in the technology space, and strive to work on exciting products/services..
-		<br>I easly dive in every project trying to learn as much as I can along the way.	
-	<br><br> When I'm not honing my computers skills, you can find me involved in some sports, dancing some <a href="http://tarantarci.blogspot.it/">popular music </a>or pouring down a few craft brews. 
-	<br><br> Below you can find my personal notes that I want to share with everyone</h3>
-      <a href="/notes" class="button button-ghost" title="notes">Notes</a>
-      <br><br><strong> GET IN TOUCH! </strong><br>
-      <ul class="social">
-  <li><a href="https://github.com/cecet23" target="_blank"><i class="icon icon-github"></i></a></li>
-  <li><a href="https://twitter.com/cecet23" target="_blank"><i class="icon icon-twitter"></i></a></li>
-  <li><a href="https://www.instagram.com/cecet23/" target="_blank"><i class="icon icon-instagram"></i></a></li>
-  <li><a href="https://linkedin.com/in/pierotenace" target="_blank"><i class="icon icon-linkedin"></i></a></li>
-  <li><a href="mailto:piero.tenace@gmail.com" target="_blank"><i class="icon icon-mail"></i></a></li>
-</ul>
-    </div>
-  </div>
-</section>
+  <div class="pagina">
+    <main>
+      <header class="intro">
+        <img src="/images/author.png" alt="Ritratto di Piero Tenace" width="168" height="168">
+        <div>
+          <p class="nome">Ciao, sono Piero</p>
+          <h1>Se l'autobus parte, il mio computer ha fatto il suo dovere.</h1>
+          <p>Vivo a Perugia e lavoro in <a href="https://www.fsbusitalia.it/">Busitalia</a> (Gruppo FS), dove coordino l'IT dell'Umbria e cerco di far sparire un foglio di carta alla volta.</p>
+          <p>Ho una laurea in Informatica e scrivo codice da quasi 20 anni. Ho cominciato con i telefoni Windows Mobile, quindi ho visto cose.</p>
+        </div>
+      </header>
 
-  <a href="http://github.com/cecet23/cecet23.github.io" target="_blank" class="github-corner"><svg width="80" height="80" viewBox="0 0 250 250" style="fill:#337ab7; color:#fff; position: absolute; top: 0; border: 0; right: 0;"><path d="M0,0 L115,115 L130,115 L142,142 L250,250 L250,0 Z"></path><path d="M128.3,109.0 C113.8,99.7 119.0,89.6 119.0,89.6 C122.0,82.7 120.5,78.6 120.5,78.6 C119.2,72.0 123.4,76.3 123.4,76.3 C127.3,80.9 125.5,87.3 125.5,87.3 C122.9,97.6 130.6,101.9 134.4,103.2" fill="currentColor" style="transform-origin: 130px 106px;" class="octo-arm"></path><path d="M115.0,115.0 C114.9,115.1 118.7,116.5 119.8,115.4 L133.7,101.6 C136.9,99.2 139.9,98.4 142.2,98.6 C133.8,88.0 127.5,74.4 143.8,58.0 C148.5,53.4 154.0,51.2 159.7,51.0 C160.3,49.4 163.2,43.6 171.4,40.1 C171.4,40.1 176.1,42.5 178.8,56.2 C183.1,58.6 187.2,61.8 190.9,65.4 C194.5,69.0 197.7,73.2 200.1,77.6 C213.8,80.2 216.3,84.9 216.3,84.9 C212.7,93.1 206.9,96.0 205.4,96.6 C205.1,102.4 203.0,107.8 198.3,112.5 C181.9,128.9 168.3,122.5 157.7,114.1 C157.9,116.9 156.7,120.9 152.7,124.9 L141.0,136.5 C139.8,137.7 141.6,141.9 141.8,141.8 Z" fill="currentColor" class="octo-body"></path></svg></a>
+      <section>
+        <h2>Il mio 2026, in quattro tappe</h2>
+        <ul class="eventi">
+          <li><span class="luogo"><span class="emoji" aria-hidden="true">⛷️</span>Cortina</span><div><strong>Olimpiadi e Paralimpiadi Milano Cortina</strong>Computer da tenere accesi e macro per far risparmiare tempo ai colleghi. Medaglie: zero.</div></li>
+          <li><span class="luogo"><span class="emoji" aria-hidden="true">🌊</span>Taranto</span><div><strong>Giochi del Mediterraneo</strong>Turni da controllare ogni giorno. Ho scritto un programma che trova i conflitti prima che li trovino gli autisti.</div></li>
+          <li><span class="luogo"><span class="emoji" aria-hidden="true">🏅</span>Puglia</span><div><strong>Trofeo CONI</strong>Tanti ragazzi, tanti autobus, un solo file Excel che comanda tutti.</div></li>
+          <li><span class="luogo"><span class="emoji" aria-hidden="true">❄️</span>Friuli</span><div><strong>Trofeo CONI Invernale</strong>Come in Puglia, ma con gli sci nel bagagliaio.</div></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Fuori dall'ufficio</h2>
+        <p>Programmo anche per i cani. Ho sviluppato da solo il gestionale del <strong>Centro Martinelli</strong>, un centro cinofilo: i clienti a quattro zampe non hanno ancora aperto un ticket.</p>
+        <p>Ho realizzato anche <a href="https://cinoteca.it/">Cinoteca</a>, sito e gestionale per educatori cinofili. Ogni cane ha la sua scheda, con valutazioni e grafici dei progressi. In pratica, una pagella.</p>
+        <p>Faccio agility con la mia cagnolina: lei corre, io cerco di starle dietro. E quando c'è <a href="http://tarantarci.blogspot.it/">musica popolare</a>, ballo.</p>
+      </section>
+
+      <section>
+        <h2>Scrivimi, rispondo anche senza ticket</h2>
+        <ul class="contatti">
+          <li><a href="mailto:piero.tenace@gmail.com"><i class="icon icon-mail" aria-hidden="true"></i>Email</a></li>
+          <li><a href="https://linkedin.com/in/pierotenace"><i class="icon icon-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+          <li><a href="https://github.com/cecet23"><i class="icon icon-github" aria-hidden="true"></i>GitHub</a></li>
+          <li><a href="https://www.instagram.com/cecet23/"><i class="icon icon-instagram" aria-hidden="true"></i>Instagram</a></li>
+        </ul>
+      </section>
+    </main>
+    <footer>© 2026 Piero Tenace</footer>
+  </div>
 </body>
 </html>
