@@ -38,6 +38,9 @@
       .intro img { width: 128px; height: 128px; }
       .intro h1 { font-size: 1.7rem; }
       .eventi li { grid-template-columns: 1fr; }
+      .pagina p:not(.nome), .eventi li div { text-align: justify; -webkit-hyphens: auto; hyphens: auto; }
+      .eventi li div.corto { text-align: left; }
+      .pagina p strong { -webkit-hyphens: none; hyphens: none; }
     }
   </style>
 </head>
@@ -60,7 +63,7 @@
           <li><span class="luogo"><span class="emoji" aria-hidden="true">⛷️</span>Cortina</span><div><strong>Olimpiadi e Paralimpiadi Milano Cortina</strong>Computer da tenere accesi e automazioni per far risparmiare tempo ai colleghi.</div></li>
           <li><span class="luogo"><span class="emoji" aria-hidden="true">🌊</span>Taranto</span><div><strong>Giochi del Mediterraneo</strong>Turni da controllare ogni giorno. Ho scritto un programma che trova i conflitti prima che li trovino gli autisti.</div></li>
           <li><span class="luogo"><span class="emoji" aria-hidden="true">🏅</span>Puglia</span><div><strong>Trofeo CONI</strong>Tanti ragazzi, tanti autobus e decine di incroci da far quadrare al minuto.</div></li>
-          <li><span class="luogo"><span class="emoji" aria-hidden="true">❄️</span>Friuli</span><div><strong>Trofeo CONI Invernale</strong>Come in Puglia, ma con gli sci nel bagagliaio.</div></li>
+          <li><span class="luogo"><span class="emoji" aria-hidden="true">❄️</span>Friuli</span><div class="corto"><strong>Trofeo CONI Invernale</strong>Come in Puglia, ma con gli sci nel bagagliaio.</div></li>
         </ul>
       </section>
 
